@@ -594,6 +594,7 @@ Created and maintained by [NativeShip.io](https://nativeship.io).
 | OpenLigaDB | [Official OpenAPI specification](https://api.openligadb.de/swagger/v1/swagger.json) Â· [API documentation](https://api.openligadb.de/) | JSON | 3.0.4 | `official` `sports` `football` `open-data` |
 | Open Trivia Database | [Community specification](specs/opentdb/openapi.yml) Â· [official API docs](https://opentdb.com/api_config.php) | YAML | 3.1.0 | `community-maintained` `open-data` `trivia` `gaming` |
 | Openverse | [Official OpenAPI specification](https://api.openverse.org/v1/schema/?format=json); [API documentation](https://api.openverse.org/v1/) | JSON | 3.0.3 | `official` `open-source` `creative-commons` `media-search` |
+| ParlayAPI | [API specification](https://parlay-api.com/openapi.json) | JSON | 3.1.0 | `official` `sports` |
 | PokÃ©API | [REST API specification](https://raw.githubusercontent.com/PokeAPI/pokeapi/master/openapi.yml) | YAML | 3.1.0 | `official` `open-source` `gaming` `public-data` |
 | Radarr | [API specification](https://raw.githubusercontent.com/Radarr/Radarr/develop/src/Radarr.Api.V3/openapi.json) Â· [project/API docs](https://github.com/Radarr/Radarr/tree/develop/src/Radarr.Api.V3) | JSON | 3.0.4 | `official` `open-source` `self-hosted` `media-management` |
 | Sonarr | [API specification](https://raw.githubusercontent.com/Sonarr/Sonarr/develop/src/Sonarr.Api.V3/openapi.json) | JSON | 3.0.1 | `official` `open-source` `media-management` `self-hosted` |
