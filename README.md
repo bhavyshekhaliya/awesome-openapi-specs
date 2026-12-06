@@ -259,6 +259,7 @@ Created and maintained by [NativeShip.io](https://nativeship.io).
 | ------------ | ----------------------------------------------------------------------------- | ---------- | ------- | ----------------------------- |
 | Braintrust | [API specification](https://raw.githubusercontent.com/braintrustdata/braintrust-openapi/main/openapi/spec.json); [API reference](https://www.braintrust.dev/docs/api-reference) | JSON | 3.0.3 | `official` `ai` `observability` `evaluation` |
 | E2B | [API specification](https://raw.githubusercontent.com/e2b-dev/E2B/main/spec/openapi.yml); [API reference](https://e2b.dev/docs/api-reference) | YAML | 3.0.0 | `official` `open-source` `ai` `sandbox` `code-execution` |
+| Giky API | [API specification](https://gikyapi.com/openapi.json) | JSON | 3.1.0 | `official` `ai` `media-generation` |
 | Groq         | [Community specification](specs/groq/openapi.yml) Â· [source docs](https://console.groq.com/docs/api-reference) | YAML | 3.1.0 | `community-maintained` `focused` `ai` `inference` |
 | Hugging Face | [Hub API specification](https://huggingface.co/.well-known/openapi.json)      | JSON       | 3.1.0   | `official` `ai` `model-hub`   |
 | Mistral AI   | [API specification](https://raw.githubusercontent.com/mistralai/platform-docs-public/main/openapi.yaml) | YAML | 3.1.0 | `official` `ai` `inference` |
