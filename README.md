@@ -395,6 +395,7 @@ Created and maintained by [NativeShip.io](https://nativeship.io).
 | FusionAuth | [API specification](https://raw.githubusercontent.com/FusionAuth/fusionauth-openapi/develop/openapi.yaml) | YAML | 3.0.3 | `official` `platform` `identity` `authentication` `user-management` |
 | Okta     | [Management API specification](https://github.com/okta/okta-management-openapi-spec) | JSON, YAML | 3.0     | `official` `identity`               |
 | Ory      | [API specifications](https://github.com/ory/sdk/tree/master/spec)                    | JSON       | 3.0     | `official` `identity` `open-source` |
+| secuveri | [Official OpenAPI specification](https://app.secuveri.com/openapi.json) · [API docs](https://app.secuveri.com/docs) | JSON | 3.1.0 | `official` `identity` `identity-verification` `kyc` |
 | Stytch   | [API specification](https://raw.githubusercontent.com/stytchauth/stytch-openapi/main/openapi.yml) | YAML | 3.0.3 | `official` `focused` `authentication` `passkeys` `b2c` `b2b` |
 | WorkOS   | [API specification](https://github.com/workos/openapi-spec/blob/main/spec/open-api-spec.yaml) | YAML | 3.1.1 | `official` `identity` `authentication` `enterprise-sso` |
 
