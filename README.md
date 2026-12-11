@@ -598,6 +598,7 @@ Created and maintained by [NativeShip.io](https://nativeship.io).
 | Radarr | [API specification](https://raw.githubusercontent.com/Radarr/Radarr/develop/src/Radarr.Api.V3/openapi.json) Â· [project/API docs](https://github.com/Radarr/Radarr/tree/develop/src/Radarr.Api.V3) | JSON | 3.0.4 | `official` `open-source` `self-hosted` `media-management` |
 | Sonarr | [API specification](https://raw.githubusercontent.com/Sonarr/Sonarr/develop/src/Sonarr.Api.V3/openapi.json) | JSON | 3.0.1 | `official` `open-source` `media-management` `self-hosted` |
 | Tailor | [API specification](https://docs.tailor.video/api-reference/openapi.json) | JSON | 3.1.0 | `official` `video` `personalization` |
+| TypeMatchup | [Official API specification](https://www.typematchup.org/openapi.json) | JSON | 3.1.0 | `official` `gaming` |
 | OMDb | [API specification](https://www.omdbapi.com/swagger.json) | JSON | 2.0 | `official` `movies` `media` |
 | OpenF1 | [Community specification](specs/openf1/openapi.yml) Ã‚Â· [source docs](https://openf1.org/docs/) | YAML | 3.1.0 | `community-maintained` `sports` `open-source` |
 | Live Tennis API | [API specification](https://docs.livetennisapi.com/openapi.yaml) | YAML | 3.1.0 | `official` `sports` |
