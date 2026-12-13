@@ -415,6 +415,7 @@ Created and maintained by [NativeShip.io](https://nativeship.io).
 | Convex        | [Management API specification](https://api.convex.dev/v1/openapi.json)                         | JSON   | 3.1.0   | `official` `backend` `developer-platform` `beta` |
 | Docker Engine | [API specification](https://github.com/moby/moby/tree/master/docs/api)                        | YAML   | 2.0     | `official` `containers` `open-source`    |
 | Grafana       | [HTTP API specification](https://github.com/grafana/grafana/blob/main/public/api-merged.json) | JSON   | 2.0     | `official` `observability` `open-source` |
+| Holosol       | [API specification](https://holosol.xyz/openapi.json)                                         | JSON   | 3.1.0   | `official` `developer-tools` `rpc`       |
 | Inngest       | [REST API v2 specification](https://api-docs.inngest.com/api-specs/v2.json)                     | JSON   | 3.0.3   | `official` `serverless-workflows` `background-jobs` |
 | LaunchDarkly  | [REST API specification](https://app.launchdarkly.com/api/v2/openapi.json)                      | JSON   | 3.0.3   | `official` `feature-management` `experimentation` |
 | PagerDuty     | [REST API specification](https://raw.githubusercontent.com/PagerDuty/api-schema/main/reference/REST/openapiv3.json) | JSON | 3.0.2 | `official` `platform` `incident-management` `on-call` `observability` |
