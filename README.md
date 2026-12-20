@@ -301,6 +301,7 @@ Created and maintained by [NativeShip.io](https://nativeship.io).
 ## Finance
 | Provider | OpenAPI spec                                                             | Format | Version | Tags                    |
 | -------- | ------------------------------------------------------------------------ | ------ | ------- | ----------------------- |
+| Bitpont GMX Markets | [API specification](https://raw.githubusercontent.com/bitpont/bitpont/main/docs/GMX.openapi.json) · [API documentation](https://www.bitpont.com/developers/markets/) | JSON | 3.1.0 | `official` `crypto` `market-data` |
 | CoinCap | [API specification](https://rest.coincap.io/api-docs.json) Â· [API documentation](https://rest.coincap.io/api-docs/) | JSON | 3.0.0 | `official` `crypto` `market-data` `financial-data` |
 | Frankfurter | [API specification](https://api.frankfurter.dev/v2/openapi.json) | JSON | 3.1.2 | `official` `currency-exchange` `exchange-rates` `open-source` |
 | Open Banking ATM Locator API | [Official Swagger 2.0 specification (Open Data API v2.3.0)](https://openbankinguk.github.io/opendata-api-docs-pub/assets/atmlocator/atml.2.3.0.swagger.json) Â· [API docs](https://openbankinguk.github.io/opendata-api-docs-pub/v2.4.0/atmlocator/atm-locator.html) | JSON | 2.0 | `official` `open-data` `finance` `atm-locator` `public-data` |
