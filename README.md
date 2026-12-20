@@ -252,6 +252,7 @@ Created and maintained by [NativeShip.io](https://nativeship.io).
 | Figma        | [REST API specification](https://github.com/figma/rest-api-spec)                                     | YAML       | 3.1     | `official` `design`             |
 | Miro         | [Developer Platform specification](https://github.com/miroapp/api-clients/blob/main/packages/generator/spec.json) | JSON | 3.0 | `official` `collaboration` |
 | OpenProject  | [API specification](https://www.openproject.org/docs/api/)                                          | JSON, YAML | 3.1     | `official` `open-source` `project-management` |
+| Taskade      | [REST API specification](https://www.taskade.com/api/documentation/v1/json) | JSON | 3.0.3 | `official` `project-management` |
 | Trello       | [REST API specification](https://developer.atlassian.com/cloud/trello/swagger.v3.json)                | JSON       | 3.0     | `official` `project-management` |
 
 ## AI
