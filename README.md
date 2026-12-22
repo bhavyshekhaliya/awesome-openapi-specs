@@ -384,6 +384,7 @@ Created and maintained by [NativeShip.io](https://nativeship.io).
 | SEOmatic | [API specification](https://app.seomatic.ai/api/v1/openapi.json) | JSON | 3.1.0 | `official` `seo` `analytics` |
 | Typesense   | [Specification repository](https://github.com/typesense/typesense-api-spec)            | YAML       | 3.0     | `official` `open-source` `search`          |
 | Turso       | [Platform API specification](https://raw.githubusercontent.com/tursodatabase/turso/main/bindings/dotnet/src/Turso.Platform.Client/openapi.json) | JSON | 3.0.1 | `official` `database` `platform` |
+| Vehicle Imagery | [API specification](https://api.vehicleimagery.com/api/openapi.json) · [API documentation](https://vehicleimagery.com/documentation) | JSON | 3.0.3 | `official` `automotive` `vehicle-images` |
 | Weaviate    | [REST API specification](https://github.com/weaviate/weaviate/tree/main/openapi-specs) | YAML       | 3.0     | `official` `open-source` `vector-database` |
 
 ## Identity
